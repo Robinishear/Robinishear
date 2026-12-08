@@ -152,19 +152,6 @@
 </g>
 
 
-<!-- now building card -->
-<g class="in" style="animation-delay:1.4s">
-<rect x="72" y="532" width="668" height="92" rx="22" fill="#10b981" fill-opacity=".05" stroke="#34d399" stroke-opacity=".55" stroke-width="1.6"/>
-<rect x="73" y="533" width="666" height="3" rx="1.5" fill="url(#gSub)" opacity=".9"/>
-<rect y="533" width="90" height="3" rx="1.5" fill="url(#gGlint2)"><animate attributeName="x" values="73;650;73" dur="6s" repeatCount="indefinite"/></rect>
-<circle cx="118" cy="578" r="30" fill="none" stroke="#34d399" stroke-width="2"><animate attributeName="r" values="28;46" dur="2.8s" repeatCount="indefinite"/><animate attributeName="opacity" values=".6;0" dur="2.8s" repeatCount="indefinite"/></circle>
-<circle cx="118" cy="578" r="30" fill="none" stroke="#B48CFF" stroke-width="2"><animate attributeName="r" values="28;46" dur="2.8s" begin="-1.4s" repeatCount="indefinite"/><animate attributeName="opacity" values=".6;0" dur="2.8s" begin="-1.4s" repeatCount="indefinite"/></circle>
-<g transform="translate(118,578)"><g><animateTransform attributeName="transform" type="scale" values="1;1.08;1" dur="2.8s" repeatCount="indefinite"/><circle r="26" fill="url(#coin)" stroke="#bbf7d0" stroke-opacity=".7" stroke-width="2" filter="url(#glow)"/><g transform="rotate(14)"><text class="sans" x="0" y="12" font-size="32" font-weight="800" text-anchor="middle" fill="#fff" style="font-style:normal">B</text></g></g></g>
-<text class="mono" x="164" y="566" font-size="15" font-weight="700" letter-spacing="4" fill="#6ee7b7">NOW BUILDING</text>
-<text class="sans" x="164" y="598" font-size="20" font-weight="600" fill="#f1e8ed">A crypto payment gateway for a BCH hackathon</text>
-<rect x="164" y="610" width="544" height="4" rx="2" fill="#2a101c"/>
-<g clip-path="url(#nowBar)" transform="translate(0,20)"><rect x="164" y="590" width="180" height="6" rx="3" fill="url(#gGlint2)" filter="url(#glow)"><animate attributeName="x" values="-16;708" dur="3.2s" repeatCount="indefinite"/></rect></g>
-</g>
 
 <!-- portrait / photo slot (unchanged: add your image URL in href) -->
 <g class="photo-in">
