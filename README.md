@@ -39,10 +39,6 @@
 
 ![Docker Rack](./files/docker-rack.svg)
 
-![Stack](./files/stack-city.svg)
-
-![Lofi](./files/lofi-dev-room.svg)
-
 
 </div>
 
